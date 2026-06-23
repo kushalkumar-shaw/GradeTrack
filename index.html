@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GradeTrack - Student Grade Calculator</title>
+    <meta name="description" content="Calculate your academic grades efficiently with GradeTrack.">
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>GradeTrack</h1>
+            <p>Calculate your grades with ease</p>
+        </header>
+
+        <main class="calculator-card">
+            <form id="grade-form">
+                <div class="subjects-container" id="subjects-container">
+                    <!-- Subject rows will be injected here -->
+                </div>
+                
+                <div class="form-actions">
+                    <button type="button" id="add-subject-btn" class="btn secondary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        Add Subject
+                    </button>
+                    <button type="submit" class="btn primary" id="calculate-btn">Calculate Grade</button>
+                </div>
+            </form>
+
+            <div id="result-section" class="result-section hidden">
+                <div class="result-header">
+                    <h2>Your Results</h2>
+                    <button type="button" id="reset-btn" class="btn icon-btn" title="Reset">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
+                    </button>
+                </div>
+                
+                <div class="results-grid">
+                    <div class="result-card">
+                        <span class="result-label">Total Marks</span>
+                        <span class="result-value" id="total-marks">0 / 0</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="result-label">Percentage</span>
+                        <span class="result-value" id="percentage">0%</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="result-label">Grade</span>
+                        <span class="result-value grade-display" id="grade">-</span>
+                    </div>
+                    <div class="result-card">
+                        <span class="result-label">Status</span>
+                        <span class="result-value status-display" id="status">-</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
